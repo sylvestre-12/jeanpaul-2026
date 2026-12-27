@@ -78,7 +78,8 @@ export default function UserDashboard() {
           desc={t.startExamDesc}
           icon="📘"
           color="bg-blue-600 hover:bg-blue-700"
-          onClick={() => router.push("/user/test")}
+          // onClick={() => router.push("/user/test")}
+          onClick={() => router.push("/user")}
         />
 
         <Card
@@ -86,7 +87,8 @@ export default function UserDashboard() {
           desc={t.readQADesc}
           icon="📊"
           color="bg-green-600 hover:bg-green-700"
-          onClick={() => router.push("/user/questions")}
+          // onClick={() => router.push("/user/questions")}
+          onClick={() => router.push("/user")}
         />
 
         <Card
@@ -94,7 +96,8 @@ export default function UserDashboard() {
           desc={t.examHistoryDesc}
           icon="📜"
           color="bg-purple-600 hover:bg-purple-700"
-          onClick={() => router.push("/user/history")}
+          // onClick={() => router.push("/user/history")}
+          onClick={() => router.push("/user")}
         />
 
         <Card
@@ -102,7 +105,8 @@ export default function UserDashboard() {
           desc={t.downloadReportsDesc}
           icon="📥"
           color="bg-orange-600 hover:bg-orange-700"
-          onClick={() => router.push("/user/history")}
+          // onClick={() => router.push("/user/history")}
+          onClick={() => router.push("/user")}
         />
 
       </div>

@@ -167,7 +167,7 @@ RW: {
   myResults: "Amanota Yanjye",
   myResultsDesc: "Reba amanota yawe ya vuba",
 
-  examHistory: "Amateka y'Ibizamini",
+  examHistory: "Reba Uko Wagiye Ukora",
   examHistoryDesc:
     "Reba ibizamini wakoze byose",
 
